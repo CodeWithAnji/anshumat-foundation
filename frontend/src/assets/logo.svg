@@ -1,0 +1,9 @@
+<!-- Simplified logo, adjust per your actual asset -->
+<svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <rect x="0" y="0" width="62" height="62" fill="white"/>
+    <path d="M10 50 L50 10" stroke="#ff6f47" stroke-width="4"/>
+    <path d="M10 50 Q30 30, 50 10" stroke="#ffb685" stroke-width="2" fill="none"/>
+    <!-- Add lines for detailed logo effect if desired -->
+  </g>
+</svg>
